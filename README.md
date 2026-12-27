@@ -12,3 +12,4 @@
 
 登場する人物・場所・演目は、すべて架空のものです。
 3Dの表示に [three.js](https://threejs.org/)（MIT License）を使っています。
+
